@@ -5,7 +5,7 @@ Voor deze test ben ik door de gehele website gaan navigeren. Dit heb ik gedaan d
 
 ## Zonder Javascript
 
-<img width="400" src="https://github.com/TygoWolven/Sprint10-Break-The-Web/assets/144010858/04a041e2-2597-4a68-ba9f-1297554a09ea">
+<img width="600" src="https://github.com/TygoWolven/Sprint10-Break-The-Web/assets/144010858/04a041e2-2597-4a68-ba9f-1297554a09ea">
 
-<img width="400" src="https://github.com/TygoWolven/Sprint10-Break-The-Web/assets/144010858/d4dffffb-c5ae-466b-ad44-964675f81d2e">
+<img width="600" src="https://github.com/TygoWolven/Sprint10-Break-The-Web/assets/144010858/d4dffffb-c5ae-466b-ad44-964675f81d2e">
 
