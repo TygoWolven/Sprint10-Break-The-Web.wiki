@@ -5,7 +5,7 @@
 **Mobile:**<br>
 <img width="600" src="https://github.com/TygoWolven/Sprint10-Break-The-Web/assets/144010858/1eea4833-068c-4f9c-bf34-601bca3940ab">
 
-Uit deze Lighthouse Peformance test is te zien dat de website op mobile minder snel werkt dan op desktop. Dit is bij de meeste websites het geval, dus hier geen uitzondering.
+Uit deze Lighthouse Peformance test is te zien dat de website op mobile minder snel werkt dan op desktop. Dit is bij de meeste websites het geval, dus hier geen uitzondering. Je ziet dat de test niet goed scoort op de 'Largest Contentful Paint'. Dit heeft te maken met....
 
 ## Functionaliteit Zonder Muis/Trackpad
 Voor deze test ben ik door de gehele website gaan navigeren. Dit heb ik gedaan door mijn TAB-toets te gebruiken, en dus niet mijn muis of trackpad. Ik heb gemerkt dat deze website een goede ondersteuning heeft voor dit soort navigatie. Je komt in een logische volgorde langs alle items op de pagina. Hoewel je wel elke keer opnieuw door de header heen moet tabben.
